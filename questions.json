@@ -1,0 +1,42 @@
+[
+    {
+        "question": "Якого кольору бургер ви хочете?",
+        "type": "radio",
+        "answers": [
+            { "title": "Стандарт", "url": "./image/burger.png" },
+            { "title": "Чорний", "url": "./image/burgerBlack.png" }
+        ]
+    },
+    {
+        "question": "З якого мʼяса ви хочете котлету?",
+        "type": "radio",
+        "answers": [
+            { "title": "Яловичина", "url": "./image/beefMeat.png" },
+            { "title": "Курка", "url": "./image/chickenMeat.png" },
+            { "title": "Свинина", "url": "./image/porkMeat.png" }
+        ]
+    },
+    {
+        "question": "Додаткові інгредієнти?",
+        "type": "checkbox",
+        "answers": [
+            { "title": "Огірок", "url": "./image/cucumber.png" },
+            { "title": "Салат", "url": "./image/salad.png" },
+            { "title": "Помідор", "url": "./image/tomato.png" },
+            { "title": "Цибуля", "url": "./image/onion.png" }
+        ]
+    },
+    {
+        "question": "Додати соус?",
+        "type": "radio",
+        "answers": [
+            { "title": "Часничний", "url": "./image/sauce1.png" },
+            { "title": "Томатний", "url": "./image/sauce2.png" },
+            { "title": "Гірчичний", "url": "./image/sauce3.png" }
+        ]
+    },
+    {
+        "question": "Введіть номер телефону",
+        "type": "phone"
+    }
+]
